@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Valenuts</string>
+    <string name="title_activity_main">Valenuts</string>
+    <string name="package_name">com.valenuts.app</string>
+    <string name="custom_url_scheme">com.valenuts.app</string>
+</resources>
